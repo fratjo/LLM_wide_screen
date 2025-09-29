@@ -1,0 +1,14 @@
+{
+	"manifest_version": 3,
+	"name": "MaxWidth Full Applier",
+	"version": "1.0.0",
+	"description": "Ajoute automatiquement la classe 'max-w-full' à tous les éléments correspondant à 'article div div'.",
+	"permissions": [],
+	"content_scripts": [
+		{
+			"matches": ["<all_urls>"],
+			"js": ["content.js"],
+			"run_at": "document_idle"
+		}
+	]
+}
